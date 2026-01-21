@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-do List</title>
+</head>
+
+<body>
+    <div id="main-container">
+        <div id="sidebar">
+            <div id="title-user">
+                <div id="icon-user" style="--progress: 75%;">
+                    <img src="./imagenes/alex.png" alt="icon-user">
+                </div>
+                <h3>Denise</h3>
+                <img src="./imagenes/chevron-down.svg" alt="user-options" class="icon" id="user-options">
+                <img src="./imagenes/nottification.svg" alt="notification" class="icon" id="notification">
+                <img src="./imagenes/dashboard.svg" alt="sidebar" class="icon" id="sidebar-active">
+            </div>
+            <div id="add-projects">
+                <div class="icon-list" id="add-icon">+</div>
+                <p>Añadir Proyectos</p>
+            </div>
+            <div id="show-projects">
+                <div id="search-project">
+                    <img src="./imagenes/search.svg" alt="" class="icon-items">
+                    <p>Buscador</p>
+                </div>
+                <!-- <div id="bandeja-Entrada" class="list">
+                    <div class="progress-container" style="--progress: 10%">
+                        <img src="./imagenes/tasks.svg" alt="">
+                    </div>
+                    <p>Mis Proyectos</p>
+                </div>
+                <div id="recientes" class="list">
+                    <div class="progress-container" style="--progress: 75%">
+                        <img src="./imagenes/history.svg" alt="">
+                    </div>
+                    <p>Hoy</p>
+                </div>
+                <div id="completados" class="list">
+                    <div class="progress-container" style="--progress: 30%">
+                        <img src="./imagenes/privacity.svg" alt="">
+                    </div>
+                    <p>Completado</p>
+                </div> -->
+            </div>
+        </div>
+        <div id="landing-pages">
+            <div id="show-lists">
+                <h1>Hoy</h1>
+                <div id="number-task">
+                    <img src="./imagenes/book-plus.svg">
+                    <p> 8 tareas</p>
+                </div>
+            </div>
+            <div class="list-name">
+                <h3 id="project-title">Mis proyectos</h3>
+                <hr>
+            </div>
+            <div id="show-tasks"></div>
+            <div id="add-task">
+                <div id="add-task-icon">+</div>
+                <p>Añadir Tareas</p>
+            </div>
+        </div>
+        <div id="blur-window-task">
+            <div class="form">
+                <h1>Add Task</h1>
+                <input type="text" placeholder="Tittle" id="input-title">
+                <input type="text" placeholder="priority" id="input-priority">
+                <input type="date" id="input-date">
+                <input type="time" id="input-hour">
+                <div>
+                    <button class="but1" id="add-task-but">Agregar</button>
+                    <button class="but2" id="close-task-but">Salir</button>
+                </div>
+            </div>
+        </div>
+        <div id="blur-window-task-edit">
+            <div class="form">
+                <h1>Edit Task</h1>
+                <input type="text" placeholder="Tittle" id="input-title-edit">
+                <input type="text" placeholder="priority" id="input-priority-edit">
+                <input type="date" id="input-date-edit">
+                <input type="time" id="input-hour-edit">
+                <div>
+                    <button class="but1" id="edit-task-but">Editar</button>
+                    <button class="but2" id="delete-task-but">Eliminar</button>
+                </div>
+            </div>
+        </div>
+        <div id="blur-window-project">
+            <div class="form">
+                <h1>Add Task</h1>
+                <input type="text" placeholder="Tittle" id="project-name">
+                <div>
+                    <button class="but1" id="add-project-but">Agregar</button>
+                    <button class="but2" id="close-project-but">Salir</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./index.js"></script>
+    <script src="./animations.js"></script>
+</body>
+
+</html>
